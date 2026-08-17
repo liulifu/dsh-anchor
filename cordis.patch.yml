@@ -1,0 +1,6 @@
+# anchor bundle patch: inserts the question-minimap plugin row.
+# The row's client half (exports["./client"]) is scanned by client-modules
+# into the browser boot graph; the host half is a no-op placeholder.
+- insert:
+    - id: anchor
+      name: anchor

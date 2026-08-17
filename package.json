@@ -1,0 +1,29 @@
+{
+  "name": "anchor",
+  "description": "Anchor (锚点): a floating question anchor for the DSH Web GUI. When a session is selected from the sidebar, a floating vertical strip appears on the right edge of the screen listing the user's questions in that session; clicking a question jumps the conversation to that question.",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots",
+        "locale"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
