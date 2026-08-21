@@ -1,5 +1,5 @@
 {
-  "name": "dsh-anchor",
+  "name": "dsh-question-anchor",
   "description": "Anchor (锚点): a floating question anchor for the DSH Web GUI. When a session is selected from the sidebar, a floating vertical strip appears on the right edge of the screen listing the user's questions in that session; clicking a question jumps the conversation to that question.",
   "version": "0.1.1",
   "type": "module",

@@ -2,5 +2,5 @@
 # The row's client half (exports["./client"]) is scanned by client-modules
 # into the browser boot graph; the host half is a no-op placeholder.
 - insert:
-    - id: dsh-anchor
-      name: dsh-anchor
+    - id: dsh-question-anchor
+      name: dsh-question-anchor
